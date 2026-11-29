@@ -4,7 +4,7 @@
 
 Welcome to my Git Practice Project!
 
-This repository documents my practical learning experience with Git and GitHub. It demonstrates the basic concepts of version control, repository management, branching, collaboration, and project documentation.
+This project showcases my ability to use Git and GitHub for managing software development, tracking changes, and working with different branches.
 
 ## 2. Repository Contents
 
@@ -37,3 +37,4 @@ Open your terminal and run:
 
 ```bash
 git clone https://github.com/AYMA33/git-practice.git
+This line was added by Developer B.

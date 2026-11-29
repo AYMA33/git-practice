@@ -6,6 +6,8 @@ Welcome to my Git Practice Project!
 
 This project showcases my ability to use Git and GitHub for managing software development, tracking changes, and working with different branches.
 
+This repository also demonstrates my practical experience with Git branching and collaboration.
+
 ## 2. Repository Contents
 
 The repository contains the following files and directories:

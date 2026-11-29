@@ -1,0 +1,69 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.7;
+}
+
+/* Main content */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Main heading */
+h1 {
+    color: #1565c0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Section headings */
+h2 {
+    color: #1976d2;
+    border-bottom: 2px solid #e5eaf0;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+/* Lists */
+li {
+    margin-bottom: 8px;
+}
+
+/* Links */
+a {
+    color: #1976d2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Code blocks */
+pre {
+    background: #f1f4f8;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}

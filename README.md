@@ -4,7 +4,7 @@
 
 Welcome to my Git Practice Project!
 
-This repository documents my practical learning experience with Git and GitHub. It demonstrates the basic concepts of version control, repository management, branching, collaboration, and project documentation.
+This repository demonstrates my practical experience with Git branching and collaboration. It demonstrates the basic concepts of version control, repository management, branching, collaboration, and project documentation.
 
 ## 2. Repository Contents
 
